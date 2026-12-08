@@ -369,8 +369,8 @@ async function payStars(){
    note("Платёж обработается в течение минуты")}
   else if(st==="cancelled")note("Платёж отменён");else if(st==="failed")note("Платёж не прошёл")})}
 function wd(){
- show(`<h2>Вывод</h2><div class="card"><p>Минимум ${fmt(CFG.minwd)} 🪙 · 1 TON = ${CFG.rate} 🪙. Доступно: ${fmt(U.coins)} 🪙</p><input type="number" id="wa" value="${Math.min(U.coins,Math.max(CFG.minwd,0))}"><input type="text" id="wad" placeholder="Адрес TON-кошелька"><p id="wt"></p><div class="row"><button class="g" id="wgo">Отправить заявку</button></div></div><div class="row"><button class="o" id="no">Закрыть</button></div>`);
- const upd=()=>$("wt").textContent="≈ "+(+$("wa").value/CFG.rate).toFixed(2)+" TON";upd();$("wa").oninput=upd;$("no").onclick=close;
+ show(`<h2>Вывод</h2><div class="card"><p>Вывод подарками. Минимум ${fmt(CFG.minwd)} 🪙. Доступно: ${fmt(U.coins)} 🪙. Заявка уходит администратору, подарок отправляется вручную.</p><input type="number" id="wa" value="${Math.min(U.coins,Math.max(CFG.minwd,0))}"><input type="text" id="wad" placeholder="Ваш @username в Telegram"><div class="row"><button class="g" id="wgo">Отправить заявку</button></div></div><div class="row"><button class="o" id="no">Закрыть</button></div>`);
+ $("wa").oninput=()=>{};$("no").onclick=close;
  $("wgo").onclick=async()=>{const j=await api("/api/withdraw",{amount:+$("wa").value,address:$("wad").value});if(j.ok){close();render();note("Заявка принята")}}}
 /* ---------- События ---------- */
 document.addEventListener("click",async e=>{
