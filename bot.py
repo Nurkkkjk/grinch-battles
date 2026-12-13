@@ -228,6 +228,8 @@ for _k, _nm in enumerate(BONUS_CASE_NAMES):
 # ---------- уникальные цены кейсов: от 5 до 15 000 звёзд, ни одна не совпадает ----------
 PRICE_MIN, PRICE_MAX = 5, 15000
 _meta = sorted(CASES, key=lambda c: c["price"])
+_meta += [{"name": f"Кейс {k}", "ico": "🎁", "hue": (k * 53) % 360, "price": 0} for k in range(70)]  # запас: больше кейсов
+_meta.sort(key=lambda c: c["price"])
 _targets = []
 for _k in range(len(_meta)):
     _t = round(PRICE_MIN * (PRICE_MAX / PRICE_MIN) ** (_k / max(1, len(_meta) - 1)))
@@ -235,12 +237,16 @@ for _k in range(len(_meta)):
     _targets.append(_t)
 _rng3, _usage3, _all = random.Random(4041), {}, CAT + NEW_POOL
 _rebuilt = []
+_taken = set()  # наполнение кейсов не совпадает ни с одним другим кейсом
 for _k, (_old, _t) in enumerate(zip(_meta, _targets)):
     _c = None
-    for _ in range(40):
-        _c = make_case(_k, _t, _old["name"], _old["ico"], _old["hue"], _rng3, _usage3, [], _all)
-        if _c: break
+    for _ in range(120):
+        _cand = make_case(_k, _t, _old["name"], _old["ico"], _old["hue"], _rng3, _usage3, [], _all)
+        if _cand and frozenset(x[1] for x in _cand["items"]) not in _taken:
+            _c = _cand
+            break
     if _c:
+        _taken.add(frozenset(x[1] for x in _c["items"]))
         _c["sec"] = secof(_old["name"], _c["price"])
         _rebuilt.append(_c)
 CASES = _rebuilt
@@ -254,6 +260,21 @@ for _c in CASES:
     _seen[_nm] = _seen.get(_nm, 0) + 1
     _c["name"] = _nm if _seen[_nm] == 1 else f"{_nm} #{_seen[_nm]}"
     _c["ico"] = _top[0]
+# ---------- особые кейсы: 2 NFT, дешёвый (99,5%) ниже цены кейса, дорогой (0,5%) выше ----------
+_sp_pool = sorted([(n, e, v) for n, e, v in CAT + NEW_POOL if n in NFT_SET], key=lambda x: x[2])
+_used_prices = {c["price"] for c in CASES}
+for _k, (_nm, _ico) in enumerate([("Персик", "🍑"), ("Медальон", "🏅"), ("Золотой персик", "🍊"), ("Королевский медальон", "🥇")]):
+    _cheap = _sp_pool[len(_sp_pool) // 3 + _k * 5]
+    _big = _sp_pool[-(3 + _k * 2)]
+    _P = round((0.995 * _cheap[2] + 0.005 * _big[2]) / 0.88)
+    while _P in _used_prices or _P <= _cheap[2]: _P += 1
+    assert _big[2] > _P, "дорогой предмет должен быть выше цены кейса"
+    _used_prices.add(_P)
+    _sp = {"id": f"sp{_k}", "name": _nm, "ico": _ico, "hue": (330 + _k * 40) % 360, "price": _P,
+           "items": [[_cheap[1], _cheap[0], _cheap[2], rar(_cheap[2]), 99.5], [_big[1], _big[0], _big[2], rar(_big[2]), 0.5]],
+           "rtp": 88, "sec": secof(_nm, _P)}
+    CASES.append(_sp)
+CASES.sort(key=lambda c: c["price"])
 CASEBY = {c["id"]: c for c in CASES}
 
 TIERS = [(200, "Bear"), (600, "Cake"), (2000, "Trophy"), (6000, "Snow Mittens"), (20000, "Homemade Cake"), (60000, "Jack-in-the-Box")]
@@ -393,11 +414,15 @@ def pub(u):
     d["hidden"] = bool(u.get("hidden"))
     d["now"] = int(time.time())
     g = u.get("mines")
-    if g: d["mg"] = {"bet": g["bet"], "m": g["m"], "open": g["open"]}
+    if g:
+        k = len(g["open"])
+        d["mg"] = {"bet": g["bet"], "m": g["m"], "open": g["open"],
+                   "mult": mines_mult(k, g["m"]) if k else 1.0,
+                   "next": mines_mult(k + 1, g["m"]) if k + 1 <= 25 - g["m"] else None}
     c = u.get("crash")
     if c: d["cr"] = {"bet": c["bet"], "t": time.time() - c["t0"]}
     t = u.get("tower")
-    if t: d["tw"] = {"bet": t["bet"], "k": t["k"], "picks": t.get("picks", [])}
+    if t: d["tw"] = {"bet": t["bet"], "k": t["k"], "picks": t.get("picks", []), "mult": tower_mult(t["k"]) if t["k"] else 1.0}
     return d
 
 
@@ -423,6 +448,7 @@ def api(fn):
         if not tu: return web.json_response({"ok": False, "err": "Откройте игру через Telegram"}, status=401)
         try: body = await req.json() if req.method == "POST" else {}
         except Exception: body = {}
+        if not isinstance(body, dict): body = {}
         uid = tu["id"]
         now = time.time()
         if ADMIN and (uid != ADMIN or VISIT_SELF) and now - VISITS.get(uid, 0) > VISIT_PAUSE:
@@ -438,6 +464,9 @@ def api(fn):
         except Err as e:
             save(uid, u)
             return web.json_response({"ok": False, "err": str(e), "user": pub(u)})
+        except Exception:
+            import traceback; traceback.print_exc()
+            return web.json_response({"ok": False, "err": "Ошибка сервера, попробуйте ещё раз"})
         save(uid, u)
         return web.json_response({"ok": True, "user": pub(u), **res})
     return h
@@ -460,7 +489,7 @@ def a_state(u, b, uid):
             "cfg": {"cps": CPS, "minstars": MIN_STARS, "rate": RATE, "ton": TON, "minwd": MINWD, "daily": DAILY, "upk": UP_K, "upmax": UP_MAX,
                     "tiers": [[n, g, BYNAME[g][1], BYNAME[g][2]] for n, g in TIERS],
                     "tasks": [list(t) for t in TASKS], "wheel": WHEEL, "crashk": CRASH_K, "slots": [[s, m] for s, _, m in SLOT_SYM],
-                    "freecase": FREE_CASE_ITEMS, "freecd": FREE_CASE_CD, "bot_user": BOT_USERNAME,
+                    "tw": [tower_mult(k) for k in range(1, TOWER_K + 1)], "plinko": PLINKO, "freecase": FREE_CASE_ITEMS, "freecd": FREE_CASE_CD, "bot_user": BOT_USERNAME,
                     "ref_bonus": REF_BONUS_COINS, "ref_min_wd": REF_MIN_WD, "ref_min_open": REF_MIN_OPEN,
                     "promo_owner_coins": CUSTOM_PROMO_OWNER_COINS, "promo_user_coins": CUSTOM_PROMO_USER_COINS}}
 
@@ -565,16 +594,25 @@ def a_advent_open(u, b, uid):
     return {"prize": prize}
 
 
+def _int_list(v, cap):
+    if not isinstance(v, list): return []
+    out = []
+    for x in v:
+        if isinstance(x, int) and not isinstance(x, bool) and x not in out: out.append(x)
+    return out[:cap]
+
+
 def a_sell(u, b, uid):
-    ids = set(b.get("ids") or []); got = [i for i in u["inv"] if i["id"] in ids]
+    ids = set(_int_list(b.get("ids"), 100000)); got = [i for i in u["inv"] if i["id"] in ids]
     if not got: raise Err("Предмет не найден")
     u["inv"] = [i for i in u["inv"] if i["id"] not in ids]; u["coins"] += sum(i["v"] for i in got)
 
 
 def a_upgrade(u, b, uid):
-    ids = list(dict.fromkeys(b.get("ids") or ([b["id"]] if "id" in b else [])))[:10]
+    ids = _int_list(b.get("ids") or ([b["id"]] if "id" in b else []), 10)
     items = [i for i in u["inv"] if i["id"] in ids]; t = BYNAME.get(b.get("target"))
-    add = int(b.get("add") or 0)
+    try: add = int(b.get("add") or 0)
+    except Exception: raise Err("Неверное значение")
     # апгрейд либо предметами, либо только звёздами (тогда ids пустой, add > 0)
     if (ids and len(items) != len(ids)) or (not ids and add <= 0) or not t: raise Err("Нельзя улучшить")
     tot = sum(i["v"] for i in items)
@@ -613,7 +651,7 @@ def a_coin(u, b, uid):
 
 
 def a_dice(u, b, uid):
-    bet = num(b, "bet", 1, 10**9); ch = num(b, "chance", 5, 90)
+    bet = num(b, "bet", 1, 10**9); ch = num(b, "chance", 5, 80)
     if bet > u["coins"]: raise Err("Не хватает ⭐")
     u["coins"] -= bet; u["st"]["g"] += 1; r = rnd(); win = r < ch; pay = int(bet * 88 / ch) if win else 0
     if win: u["coins"] += pay; u["st"]["gw"] += 1; u["st"]["won"] += pay
