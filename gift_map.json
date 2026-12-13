@@ -1,0 +1,677 @@
+{
+ "Artisan Brick": {
+  "file": "assets_v2/webp/artisan_brick.webp",
+  "stars": 81,
+  "id": "6005797617768858105"
+ },
+ "Astral Shard": {
+  "file": "assets_v2/webp/astral_shard.webp",
+  "stars": 133,
+  "id": "5933629604416717361"
+ },
+ "B-Day Candle": {
+  "file": "assets_v2/webp/bday_candle.webp",
+  "stars": 6,
+  "id": "5782984811920491178"
+ },
+ "Berry Box": {
+  "file": "assets_v2/webp/berry_box.webp",
+  "stars": 10,
+  "id": "5882252952218894938"
+ },
+ "Big Year": {
+  "file": "assets_v2/webp/big_year.webp",
+  "stars": 5,
+  "id": "6028283532500009446"
+ },
+ "Bling Binky": {
+  "file": "assets_v2/webp/bling_binky.webp",
+  "stars": 29,
+  "id": "5902339509239940491"
+ },
+ "Bonded Ring": {
+  "file": "assets_v2/webp/bonded_ring.webp",
+  "stars": 48,
+  "id": "5870661333703197240"
+ },
+ "Bow Tie": {
+  "file": "assets_v2/webp/bow_tie.webp",
+  "stars": 7,
+  "id": "5895544372761461960"
+ },
+ "Bunny Muffin": {
+  "file": "assets_v2/webp/bunny_muffin.webp",
+  "stars": 9,
+  "id": "5935936766358847989"
+ },
+ "Candy Cane": {
+  "file": "assets_v2/webp/candy_cane.webp",
+  "stars": 5,
+  "id": "6003373314888696650"
+ },
+ "Clover Pin": {
+  "file": "assets_v2/webp/clover_pin.webp",
+  "stars": 6,
+  "id": "5960747083030856414"
+ },
+ "Cookie Heart": {
+  "file": "assets_v2/webp/cookie_heart.webp",
+  "stars": 6,
+  "id": "6001538689543439169"
+ },
+ "Crystal Ball": {
+  "file": "assets_v2/webp/crystal_ball.webp",
+  "stars": 15,
+  "id": "5841336413697606412"
+ },
+ "Cupid Charm": {
+  "file": "assets_v2/webp/cupid_charm.webp",
+  "stars": 25,
+  "id": "5868561433997870501"
+ },
+ "Desk Calendar": {
+  "file": "assets_v2/webp/desk_calendar.webp",
+  "stars": 6,
+  "id": "5782988952268964995"
+ },
+ "Diamond Ring": {
+  "file": "assets_v2/webp/diamond_ring.webp",
+  "stars": 39,
+  "id": "5868503709637411929"
+ },
+ "Durov's Cap": {
+  "file": "assets_v2/webp/durovs_cap.webp",
+  "stars": 424,
+  "id": "5915521180483191380"
+ },
+ "Easter Egg": {
+  "file": "assets_v2/webp/easter_egg.webp",
+  "stars": 5,
+  "id": "5773668482394620318"
+ },
+ "Electric Skull": {
+  "file": "assets_v2/webp/electric_skull.webp",
+  "stars": 31,
+  "id": "5846192273657692751"
+ },
+ "Eternal Candle": {
+  "file": "assets_v2/webp/eternal_candle.webp",
+  "stars": 7,
+  "id": "5821205665758053411"
+ },
+ "Eternal Rose": {
+  "file": "assets_v2/webp/eternal_rose.webp",
+  "stars": 31,
+  "id": "5882125812596999035"
+ },
+ "Evil Eye": {
+  "file": "assets_v2/webp/evil_eye.webp",
+  "stars": 10,
+  "id": "5825480571261813595"
+ },
+ "Faith Amulet": {
+  "file": "assets_v2/webp/faith_amulet.webp",
+  "stars": 7,
+  "id": "6003456431095808759"
+ },
+ "Flying Broom": {
+  "file": "assets_v2/webp/flying_broom.webp",
+  "stars": 14,
+  "id": "5837063436634161765"
+ },
+ "Fresh Socks": {
+  "file": "assets_v2/webp/fresh_socks.webp",
+  "stars": 5,
+  "id": "5895603153683874485"
+ },
+ "Gem Signet": {
+  "file": "assets_v2/webp/gem_signet.webp",
+  "stars": 71,
+  "id": "5859442703032386168"
+ },
+ "Genie Lamp": {
+  "file": "assets_v2/webp/genie_lamp.webp",
+  "stars": 38,
+  "id": "5933531623327795414"
+ },
+ "Ginger Cookie": {
+  "file": "assets_v2/webp/ginger_cookie.webp",
+  "stars": 6,
+  "id": "5983484377902875708"
+ },
+ "Hanging Star": {
+  "file": "assets_v2/webp/hanging_star.webp",
+  "stars": 11,
+  "id": "5915733223018594841"
+ },
+ "Happy Brownie": {
+  "file": "assets_v2/webp/happy_brownie.webp",
+  "stars": 5,
+  "id": "6006064678835323371"
+ },
+ "Heart Locket": {
+  "file": "assets_v2/webp/heart_locket.webp",
+  "stars": 1545,
+  "id": "5868455043362980631"
+ },
+ "Heroic Helmet": {
+  "file": "assets_v2/webp/heroic_helmet.webp",
+  "stars": 189,
+  "id": "5895328365971244193"
+ },
+ "Hex Pot": {
+  "file": "assets_v2/webp/hex_pot.webp",
+  "stars": 6,
+  "id": "5825801628657124140"
+ },
+ "Holiday Drink": {
+  "file": "assets_v2/webp/holiday_drink.webp",
+  "stars": 5,
+  "id": "6003735372041814769"
+ },
+ "Homemade Cake": {
+  "file": "assets_v2/webp/homemade_cake.webp",
+  "stars": 6,
+  "id": "5783075783622787539"
+ },
+ "Hypno Lollipop": {
+  "file": "assets_v2/webp/hypno_lollipop.webp",
+  "stars": 5,
+  "id": "5825895989088617224"
+ },
+ "Ice Cream": {
+  "file": "assets_v2/webp/ice_cream.webp",
+  "stars": 5,
+  "id": "5900177027566142759"
+ },
+ "Input Key": {
+  "file": "assets_v2/webp/input_key.webp",
+  "stars": 7,
+  "id": "5870972044522291836"
+ },
+ "Instant Ramen": {
+  "file": "assets_v2/webp/instant_ramen.webp",
+  "stars": 5,
+  "id": "6005564615793050414"
+ },
+ "Ion Gem": {
+  "file": "assets_v2/webp/ion_gem.webp",
+  "stars": 77,
+  "id": "5843762284240831056"
+ },
+ "Ionic Dryer": {
+  "file": "assets_v2/webp/ionic_dryer.webp",
+  "stars": 18,
+  "id": "5933937398953018107"
+ },
+ "Jack-in-the-Box": {
+  "file": "assets_v2/webp/jackinthebox.webp",
+  "stars": 5,
+  "id": "6005659564635063386"
+ },
+ "Jelly Bunny": {
+  "file": "assets_v2/webp/jelly_bunny.webp",
+  "stars": 11,
+  "id": "5915502858152706668"
+ },
+ "Jester Hat": {
+  "file": "assets_v2/webp/jester_hat.webp",
+  "stars": 5,
+  "id": "5933590374185435592"
+ },
+ "Jingle Bells": {
+  "file": "assets_v2/webp/jingle_bells.webp",
+  "stars": 11,
+  "id": "6001473264306619020"
+ },
+ "Jolly Chimp": {
+  "file": "assets_v2/webp/jolly_chimp.webp",
+  "stars": 10,
+  "id": "6005880141270483700"
+ },
+ "Joyful Bundle": {
+  "file": "assets_v2/webp/joyful_bundle.webp",
+  "stars": 9,
+  "id": "5870862540036113469"
+ },
+ "Khabib's Papakha": {
+  "file": "assets_v2/webp/khabibs_papakha.webp",
+  "stars": 30,
+  "id": "5839094187366024301"
+ },
+ "Kissed Frog": {
+  "file": "assets_v2/webp/kissed_frog.webp",
+  "stars": 56,
+  "id": "5845776576658015084"
+ },
+ "Light Sword": {
+  "file": "assets_v2/webp/light_sword.webp",
+  "stars": 7,
+  "id": "5897581235231785485"
+ },
+ "Lol Pop": {
+  "file": "assets_v2/webp/lol_pop.webp",
+  "stars": 5,
+  "id": "5170594532177215681"
+ },
+ "Loot Bag": {
+  "file": "assets_v2/webp/loot_bag.webp",
+  "stars": 141,
+  "id": "5868659926187901653"
+ },
+ "Love Candle": {
+  "file": "assets_v2/webp/love_candle.webp",
+  "stars": 13,
+  "id": "5915550639663874519"
+ },
+ "Love Potion": {
+  "file": "assets_v2/webp/love_potion.webp",
+  "stars": 17,
+  "id": "5868348541058942091"
+ },
+ "Low Rider": {
+  "file": "assets_v2/webp/low_rider.webp",
+  "stars": 81,
+  "id": "6014675319464657779"
+ },
+ "Lunar Snake": {
+  "file": "assets_v2/webp/lunar_snake.webp",
+  "stars": 5,
+  "id": "6028426950047957932"
+ },
+ "Lush Bouquet": {
+  "file": "assets_v2/webp/lush_bouquet.webp",
+  "stars": 7,
+  "id": "5871002671934079382"
+ },
+ "Mad Pumpkin": {
+  "file": "assets_v2/webp/mad_pumpkin.webp",
+  "stars": 14,
+  "id": "5841632504448025405"
+ },
+ "Magic Potion": {
+  "file": "assets_v2/webp/magic_potion.webp",
+  "stars": 68,
+  "id": "5846226946928673709"
+ },
+ "Mighty Arm": {
+  "file": "assets_v2/webp/mighty_arm.webp",
+  "stars": 131,
+  "id": "5895518353849582541"
+ },
+ "Mini Oscar": {
+  "file": "assets_v2/webp/mini_oscar.webp",
+  "stars": 73,
+  "id": "5879737836550226478"
+ },
+ "Money Pot": {
+  "file": "assets_v2/webp/money_pot.webp",
+  "stars": 6,
+  "id": "5963238670868677492"
+ },
+ "Moon Pendant": {
+  "file": "assets_v2/webp/moon_pendant.webp",
+  "stars": 7,
+  "id": "5998981470310368313"
+ },
+ "Mousse Cake": {
+  "file": "assets_v2/webp/mousse_cake.webp",
+  "stars": 6,
+  "id": "5935877878062253519"
+ },
+ "Nail Bracelet": {
+  "file": "assets_v2/webp/nail_bracelet.webp",
+  "stars": 138,
+  "id": "5870720080265871962"
+ },
+ "Neko Helmet": {
+  "file": "assets_v2/webp/neko_helmet.webp",
+  "stars": 43,
+  "id": "5933793770951673155"
+ },
+ "Party Sparkler": {
+  "file": "assets_v2/webp/party_sparkler.webp",
+  "stars": 6,
+  "id": "6003643167683903930"
+ },
+ "Perfume Bottle": {
+  "file": "assets_v2/webp/perfume_bottle.webp",
+  "stars": 86,
+  "id": "5913517067138499193"
+ },
+ "Pet Snake": {
+  "file": "assets_v2/webp/pet_snake.webp",
+  "stars": 5,
+  "id": "6023917088358269866"
+ },
+ "Plush Pepe": {
+  "file": "assets_v2/webp/plush_pepe.webp",
+  "stars": 6936,
+  "id": "5936013938331222567"
+ },
+ "Precious Peach": {
+  "file": "assets_v2/webp/precious_peach.webp",
+  "stars": 274,
+  "id": "5933671725160989227"
+ },
+ "Pretty Posy": {
+  "file": "assets_v2/webp/pretty_posy.webp",
+  "stars": 6,
+  "id": "5933737850477478635"
+ },
+ "Record Player": {
+  "file": "assets_v2/webp/record_player.webp",
+  "stars": 15,
+  "id": "5856973938650776169"
+ },
+ "Restless Jar": {
+  "file": "assets_v2/webp/restless_jar.webp",
+  "stars": 6,
+  "id": "5870784783948186838"
+ },
+ "Sakura Flower": {
+  "file": "assets_v2/webp/sakura_flower.webp",
+  "stars": 12,
+  "id": "5167939598143193218"
+ },
+ "Santa Hat": {
+  "file": "assets_v2/webp/santa_hat.webp",
+  "stars": 9,
+  "id": "5983471780763796287"
+ },
+ "Scared Cat": {
+  "file": "assets_v2/webp/scared_cat.webp",
+  "stars": 287,
+  "id": "5837059369300132790"
+ },
+ "Sharp Tongue": {
+  "file": "assets_v2/webp/sharp_tongue.webp",
+  "stars": 53,
+  "id": "5841689550203650524"
+ },
+ "Signet Ring": {
+  "file": "assets_v2/webp/signet_ring.webp",
+  "stars": 39,
+  "id": "5936085638515261992"
+ },
+ "Skull Flower": {
+  "file": "assets_v2/webp/skull_flower.webp",
+  "stars": 14,
+  "id": "5839038009193792264"
+ },
+ "Sky Stilettos": {
+  "file": "assets_v2/webp/sky_stilettos.webp",
+  "stars": 25,
+  "id": "5870947077877400011"
+ },
+ "Sleigh Bell": {
+  "file": "assets_v2/webp/sleigh_bell.webp",
+  "stars": 10,
+  "id": "5981026247860290310"
+ },
+ "Snake Box": {
+  "file": "assets_v2/webp/snake_box.webp",
+  "stars": 5,
+  "id": "6023679164349940429"
+ },
+ "Snoop Cigar": {
+  "file": "assets_v2/webp/snoop_cigar.webp",
+  "stars": 17,
+  "id": "6012435906336654262"
+ },
+ "Snoop Dogg": {
+  "file": "assets_v2/webp/snoop_dogg.webp",
+  "stars": 7,
+  "id": "6014591077976114307"
+ },
+ "Snow Globe": {
+  "file": "assets_v2/webp/snow_globe.webp",
+  "stars": 8,
+  "id": "5981132629905245483"
+ },
+ "Snow Mittens": {
+  "file": "assets_v2/webp/snow_mittens.webp",
+  "stars": 10,
+  "id": "5980789805615678057"
+ },
+ "Spiced Wine": {
+  "file": "assets_v2/webp/spiced_wine.webp",
+  "stars": 6,
+  "id": "5913442287462908725"
+ },
+ "Spring Basket": {
+  "file": "assets_v2/webp/spring_basket.webp",
+  "stars": 7,
+  "id": "5773725897517433693"
+ },
+ "Spy Agaric": {
+  "file": "assets_v2/webp/spy_agaric.webp",
+  "stars": 7,
+  "id": "5821261908354794038"
+ },
+ "Star Notepad": {
+  "file": "assets_v2/webp/star_notepad.webp",
+  "stars": 5,
+  "id": "5936017773737018241"
+ },
+ "Stellar Rocket": {
+  "file": "assets_v2/webp/stellar_rocket.webp",
+  "stars": 6,
+  "id": "6042113507581755979"
+ },
+ "Swag Bag": {
+  "file": "assets_v2/webp/swag_bag.webp",
+  "stars": 7,
+  "id": "6012607142387778152"
+ },
+ "Swiss Watch": {
+  "file": "assets_v2/webp/swiss_watch.webp",
+  "stars": 66,
+  "id": "5936043693864651359"
+ },
+ "Tama Gadget": {
+  "file": "assets_v2/webp/tama_gadget.webp",
+  "stars": 6,
+  "id": "6023752243218481939"
+ },
+ "Top Hat": {
+  "file": "assets_v2/webp/top_hat.webp",
+  "stars": 11,
+  "id": "5897593557492957738"
+ },
+ "Toy Bear": {
+  "file": "assets_v2/webp/toy_bear.webp",
+  "stars": 39,
+  "id": "5868220813026526561"
+ },
+ "Trapped Heart": {
+  "file": "assets_v2/webp/trapped_heart.webp",
+  "stars": 21,
+  "id": "5841391256135008713"
+ },
+ "UFC Strike": {
+  "file": "assets_v2/webp/ufc_strike.webp",
+  "stars": 19,
+  "id": "5882260270843168924"
+ },
+ "Valentine Box": {
+  "file": "assets_v2/webp/valentine_box.webp",
+  "stars": 14,
+  "id": "5868595669182186720"
+ },
+ "Vintage Cigar": {
+  "file": "assets_v2/webp/vintage_cigar.webp",
+  "stars": 46,
+  "id": "5857140566201991735"
+ },
+ "Voodoo Doll": {
+  "file": "assets_v2/webp/voodoo_doll.webp",
+  "stars": 44,
+  "id": "5836780359634649414"
+ },
+ "Westside Sign": {
+  "file": "assets_v2/webp/westside_sign.webp",
+  "stars": 127,
+  "id": "6014697240977737490"
+ },
+ "Whip Cupcake": {
+  "file": "assets_v2/webp/whip_cupcake.webp",
+  "stars": 5,
+  "id": "5933543975653737112"
+ },
+ "Winter Wreath": {
+  "file": "assets_v2/webp/winter_wreath.webp",
+  "stars": 6,
+  "id": "5983259145522906006"
+ },
+ "Witch Hat": {
+  "file": "assets_v2/webp/witch_hat.webp",
+  "stars": 7,
+  "id": "5821384757304362229"
+ },
+ "Xmas Stocking": {
+  "file": "assets_v2/webp/xmas_stocking.webp",
+  "stars": 5,
+  "id": "6003767644426076664"
+ },
+ "Timeless Book": {
+  "file": "assets_v2/webp/timeless_book.webp",
+  "stars": 5,
+  "id": "5886387158889005864"
+ },
+ "Vice Cream": {
+  "file": "assets_v2/webp/vice_cream.webp",
+  "stars": 5,
+  "id": "5898012527257715797"
+ },
+ "Victory Medal": {
+  "file": "assets_v2/webp/victory_medal.webp",
+  "stars": 5,
+  "id": "5830340739074097859"
+ },
+ "Pool Float": {
+  "file": "assets_v2/webp/pool_float.webp",
+  "stars": 5,
+  "id": "5832644211639321671"
+ },
+ "Surge Board": {
+  "file": "assets_v2/webp/surge_board.webp",
+  "stars": 8,
+  "id": "5832497899283415733"
+ },
+ "Chill Flame": {
+  "file": "assets_v2/webp/chill_flame.webp",
+  "stars": 5,
+  "id": "5999277561060787166"
+ },
+ "Mood Pack": {
+  "file": "assets_v2/webp/mood_pack.webp",
+  "stars": 5,
+  "id": "5886756255493523118"
+ },
+ "Rare Bird": {
+  "file": "assets_v2/webp/rare_bird.webp",
+  "stars": 32,
+  "id": "5999116401002939514"
+ },
+ "Durov's Glasses": {
+  "file": "assets_v2/webp/durovs_glasses.webp",
+  "stars": 142,
+  "id": "5834651202612102354"
+ },
+ "Liberty Figure": {
+  "file": "assets_v2/webp/liberty_figure.webp",
+  "stars": 6,
+  "id": "5999298447486747746"
+ },
+ "Triple Meow": {
+  "file": "assets_v2/webp/triple_meow.webp",
+  "stars": 0,
+  "id": "5882129648002794519"
+ },
+ "Algorithm Cup": {
+  "file": "assets_v2/webp/algorithm_cup.webp",
+  "stars": 1755,
+  "id": "6050827940390765935"
+ },
+ "Intelligence Cup": {
+  "file": "assets_v2/webp/intelligence_cup.webp",
+  "stars": 1040,
+  "id": "6046499901846586791"
+ },
+ "White Gilded": {
+  "file": "assets_v2/webp/white_gilded.webp",
+  "stars": 0,
+  "id": "5913351908466098791"
+ },
+ "The Creation": {
+  "file": "assets_v2/webp/the_creation.webp",
+  "stars": 0,
+  "id": "5872744075014177223"
+ },
+ "Digital Rain": {
+  "file": "assets_v2/webp/digital_rain.webp",
+  "stars": 0,
+  "id": "5832279504491381684"
+ },
+ "Ghostface": {
+  "file": "assets_v2/webp/ghostface.webp",
+  "stars": 0,
+  "id": "5775966332847654507"
+ },
+ "Bear": {
+  "file": "assets_v2/webp/gift_5170233102089322756.webp",
+  "stars": 15,
+  "id": "5170233102089322756"
+ },
+ "Heart": {
+  "file": "assets_v2/webp/gift_5170145012310081615.webp",
+  "stars": 15,
+  "id": "5170145012310081615"
+ },
+ "Gift": {
+  "file": "assets_v2/webp/gift_5170250947678437525.webp",
+  "stars": 25,
+  "id": "5170250947678437525"
+ },
+ "Rose": {
+  "file": "assets_v2/webp/gift_5168103777563050263.webp",
+  "stars": 25,
+  "id": "5168103777563050263"
+ },
+ "Cake": {
+  "file": "assets_v2/webp/gift_5170144170496491616.webp",
+  "stars": 50,
+  "id": "5170144170496491616"
+ },
+ "Bouquet": {
+  "file": "assets_v2/webp/gift_5170314324215857265.webp",
+  "stars": 50,
+  "id": "5170314324215857265"
+ },
+ "Rocket": {
+  "file": "assets_v2/webp/gift_5170564780938756245.webp",
+  "stars": 50,
+  "id": "5170564780938756245"
+ },
+ "Champagne": {
+  "file": "assets_v2/webp/gift_6028601630662853006.webp",
+  "stars": 50,
+  "id": "6028601630662853006"
+ },
+ "Trophy": {
+  "file": "assets_v2/webp/gift_5168043875654172773.webp",
+  "stars": 100,
+  "id": "5168043875654172773"
+ },
+ "Ring": {
+  "file": "assets_v2/webp/gift_5170690322832818290.webp",
+  "stars": 100,
+  "id": "5170690322832818290"
+ },
+ "Diamond": {
+  "file": "assets_v2/webp/gift_5170521118301225164.webp",
+  "stars": 100,
+  "id": "5170521118301225164"
+ }
+}
