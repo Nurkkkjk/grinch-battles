@@ -1,0 +1,19 @@
+:root{--bg:#191713;--card:#24211b;--ink:#f3ecdc;--hot:#f2b705;--red:#d9482b}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:500 15px 'Golos Text',sans-serif;padding:14px 14px 40px}
+header,nav,.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+header b,h3{font-family:Unbounded,sans-serif}header i{background:var(--red);font-style:normal;padding:0 6px;margin-left:4px;display:inline-block;transform:rotate(-4deg)}
+button,input{font:700 14px 'Golos Text',sans-serif;border:2px solid #000;border-radius:6px;padding:10px 12px;background:var(--ink);color:#191713}
+button{box-shadow:3px 3px 0 #000}button:active{transform:translate(3px,3px);box-shadow:none}
+#bal,.main,nav .on{background:var(--hot)}nav{overflow-x:auto;margin:16px 0 10px;padding-bottom:4px}
+.daily{width:100%;margin-bottom:12px;background:var(--card);color:var(--ink);border:2px dashed var(--hot)}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--card);border:2px solid #000;box-shadow:4px 4px 0 #000;border-radius:10px;padding:10px;text-align:center}
+.card img,.coin{width:80%;aspect-ratio:1;object-fit:contain}.card.sel{border-color:var(--hot)}
+.coin{display:grid;place-items:center;margin:auto;font-size:40px;color:var(--hot)}
+.price{color:var(--hot);font-weight:700}.wide{grid-column:1/-1;width:100%}
+dialog{margin:auto;width:92%;max-height:85vh;background:var(--bg);color:var(--ink);border:2px solid var(--hot);border-radius:12px;padding:16px;text-align:center}
+dialog::backdrop{background:#000c}dialog>button{width:100%;margin-top:10px}
+.reel{overflow:hidden;position:relative;margin:12px 0;border-block:2px solid var(--hot)}.reel:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;background:var(--red)}
+.strip{display:flex}.strip>*{margin:0;flex:0 0 90px;width:90px;height:90px}
+.odds{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:12px;font-size:12px}
+.odds img{width:100%}input{width:100%;margin-top:10px}
